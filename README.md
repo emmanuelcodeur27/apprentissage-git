@@ -1,2 +1,10 @@
 # apprentissage-git
-Mon premier dépôt pour apprendre Git et GitHub.
+
+Je commence à apprendre Git et GitHub.
+
+Objectifs :
+
+- Comprendre Git
+- Maîtriser les commits
+- Apprendre les branches
+- Collaborer sur GitHub
