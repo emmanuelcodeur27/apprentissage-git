@@ -8,3 +8,8 @@ Objectifs :
 - Maîtriser les commits
 - Apprendre les branches
 - Collaborer sur GitHub
+
+## Fonctionnalité paiement
+
+- Préparation du système de paiement
+- Intégration future de Mobile Money
